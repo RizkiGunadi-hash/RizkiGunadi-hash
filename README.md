@@ -8,23 +8,27 @@ I enjoy building websites and applications, especially projects related to infor
 
 I'm familiar with PHP and MySQL for web development, and I have also worked with Java to build desktop applications.
 
-### What I've Been Working On
+## What I've Been Working On
 
 Here are some projects I've worked on:
 
-**TaniCerdas AI**  
+### [TaniCerdas](https://github.com/RizkiGunadi-hash/TaniCerdas)
+
 A web application for identifying plants and plant diseases using AI API integration. Built with PHP and MySQL.
 
-**GajiKu Pro**  
+### GajiKu Pro
+
 An employee payroll management system developed for PT Cahaya Lestari. It includes employee data, attendance, overtime, salary calculations, deductions, and reports.
 
-**Java Cashier & Inventory System**  
-A desktop application for managing sales, inventory, and business transactions using Java and MySQL.
+### Java Cashier & Inventory System
 
-**PrestaShop E-Commerce**  
+A desktop application project for managing sales, inventory, and business transactions using Java and MySQL.
+
+### PrestaShop E-Commerce
+
 An online store project using PrestaShop, including product management and store configuration.
 
-### Technologies & Tools
+## Technologies & Tools
 
 - PHP
 - MySQL
@@ -36,14 +40,14 @@ An online store project using PrestaShop, including product management and store
 - NetBeans
 - PrestaShop
 
-### A Little More About Me
+## A Little More About Me
 
 - Currently improving my skills in web development.
 - Interested in building useful and practical applications.
 - Enjoy learning new technologies through hands-on projects.
 - Open to junior developer opportunities, remote work, and collaboration.
 
-### Find Me
+## Find Me
 
 - GitHub: [@RizkiGunadi-hash](https://github.com/RizkiGunadi-hash)
 - Location: Jakarta, Indonesia
