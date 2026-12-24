@@ -12,21 +12,23 @@ I'm familiar with PHP and MySQL for web development, and I have also worked with
 
 Here are some projects I've worked on:
 
+### [GajiKu](https://github.com/RizkiGunadi-hash/GajiKu)
+
+An employee payroll management system developed for PT Cahaya Lestari. It includes employee data, attendance, overtime, salary calculations, deductions, and reports.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+
 ### [TaniCerdas](https://github.com/RizkiGunadi-hash/TaniCerdas)
 
 A web application for identifying plants and plant diseases using AI API integration. Built with PHP and MySQL.
 
-### GajiKu Pro
-
-An employee payroll management system developed for PT Cahaya Lestari. It includes employee data, attendance, overtime, salary calculations, deductions, and reports.
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript, AI API Integration.
 
 ### Java Cashier & Inventory System
 
 A desktop application project for managing sales, inventory, and business transactions using Java and MySQL.
 
-### PrestaShop E-Commerce
-
-An online store project using PrestaShop, including product management and store configuration.
+**Technologies:** Java, MySQL, NetBeans.
 
 ## Technologies & Tools
 
